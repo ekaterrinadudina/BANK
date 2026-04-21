@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.BANK" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#9A82DB</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorOnBackground">#4A3B6E</item>
+        <item name="colorOnSurface">#3C3C3C</item>
+        <item name="colorPrimaryVariant">#C5B8E8</item>
+        <item name="colorSurface">#DDDDDD</item>
+        <item name="colorButtonNormal">#2D2D2D</item>
+
+    </style>
+</resources>

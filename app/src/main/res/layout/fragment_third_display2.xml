@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/title_income"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ДОХОДЫ ЗА МЕСЯЦ"
+        android:contentDescription="доходы за месяц"
+
+        android:textSize="30sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/total_income"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Всего: 45 000 ₽"
+        android:contentDescription="всего 45000 рублей"
+
+        android:textColor="#4CAF50"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/title_income" />
+
+    <TextView
+        android:id="@+id/inc1_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="🏢 Зарплата"
+        android:contentDescription="зарплата"
+
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/total_income" />
+
+    <TextView
+        android:id="@+id/inc1_amount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="35 000 ₽"
+        android:contentDescription="35000 рублей"
+
+        android:textColor="#4CAF50"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/inc1_name" />
+
+    <TextView
+        android:id="@+id/inc2_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="💸 Переводы"
+        android:contentDescription="переводы"
+
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/inc1_name" />
+
+    <TextView
+        android:id="@+id/inc2_amount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="5 000 ₽"
+        android:contentDescription="5000 рублей"
+
+        android:textColor="#4CAF50"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/inc2_name" />
+
+    <TextView
+        android:id="@+id/inc3_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="💳 Кэшбэк"
+        android:contentDescription="кэшбек"
+
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/inc2_name" />
+
+    <TextView
+        android:id="@+id/inc3_amount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="1 240 ₽"
+        android:contentDescription="1240 рублей"
+
+        android:textColor="#4CAF50"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/inc3_name" />
+
+    <TextView
+        android:id="@+id/inc4_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="📈 Проценты по счёту"
+        android:contentDescription="проценты по счету"
+
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/inc3_name" />
+
+    <TextView
+        android:id="@+id/inc4_amount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="760 ₽"
+        android:contentDescription="760 рублей"
+
+        android:textColor="#4CAF50"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/inc4_name" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

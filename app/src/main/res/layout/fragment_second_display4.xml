@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/title_history"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="История платежей"
+        android:contentDescription="История платежей"
+
+        android:textSize="30sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/pay1_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="💡 Электричество"
+        android:contentDescription="электричество"
+
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/title_history" />
+
+    <TextView
+        android:id="@+id/pay1_amount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="1 250 ₽"
+        android:contentDescription="1250 рублей"
+
+        android:textColor="#4CAF50"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/pay1_name" />
+
+    <TextView
+        android:id="@+id/pay1_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Оплачено: 10.03.2025"
+        android:contentDescription="оплаченое 10 марта 2025 года"
+
+        android:textColor="#626262"
+        android:textSize="15sp"
+        app:layout_constraintStart_toStartOf="@+id/pay1_name"
+        app:layout_constraintTop_toBottomOf="@+id/pay1_name" />
+
+    <TextView
+        android:id="@+id/pay2_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="💧 Вода"
+        android:contentDescription="Вода"
+
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/pay1_date" />
+
+    <TextView
+        android:id="@+id/pay2_amount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="890 ₽"
+        android:contentDescription="890 рублей"
+
+        android:textColor="#4CAF50"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/pay2_name" />
+
+    <TextView
+        android:id="@+id/pay2_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Оплачено: 05.03.2025"
+        android:contentDescription="оплачено 5 марта 2025 года"
+
+        android:textColor="#626262"
+        android:textSize="15sp"
+        app:layout_constraintStart_toStartOf="@+id/pay2_name"
+        app:layout_constraintTop_toBottomOf="@+id/pay2_name" />
+
+    <TextView
+        android:id="@+id/pay3_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="🔥 Отопление"
+        android:contentDescription="отопление"
+
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/pay2_date" />
+
+    <TextView
+        android:id="@+id/pay3_amount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="3 200 ₽"
+        android:contentDescription="3200 рублей"
+
+        android:textColor="#4CAF50"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/pay3_name" />
+
+    <TextView
+        android:id="@+id/pay3_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Оплачено: 20.02.2025"
+        android:contentDescription="оплачено 20 февраля 2025 года"
+
+        android:textColor="#626262"
+        android:textSize="15sp"
+        app:layout_constraintStart_toStartOf="@+id/pay3_name"
+        app:layout_constraintTop_toBottomOf="@+id/pay3_name" />
+
+    <TextView
+        android:id="@+id/pay4_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="🗑️ Вывоз мусора"
+        android:contentDescription="вывоз мусора"
+
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/pay3_date" />
+
+    <TextView
+        android:id="@+id/pay4_amount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="320 ₽"
+        android:contentDescription="320 рублей"
+
+        android:textColor="#4CAF50"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/pay4_name" />
+
+    <TextView
+        android:id="@+id/pay4_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Оплачено: 15.02.2025"
+        android:contentDescription="оплачено 15 февраля 2025 года"
+
+        android:textColor="#626262"
+        android:textSize="15sp"
+        app:layout_constraintStart_toStartOf="@+id/pay4_name"
+        app:layout_constraintTop_toBottomOf="@+id/pay4_name" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/title_expenses"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="РАСХОД ЗА МЕСЯЦ"
+        android:contentDescription="расход за месяц"
+
+        android:textSize="30sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/total_expenses"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Всего: 18 450 ₽"
+        android:contentDescription="Всего: 18 450 рублей"
+
+        android:textColor="#F44336"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/title_expenses" />
+
+    <TextView
+        android:id="@+id/cat_food"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="🛒 Продукты"
+        android:contentDescription="ПРодукты"
+
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/total_expenses" />
+
+    <TextView
+        android:id="@+id/cat_food_amount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="6 200 ₽"
+        android:contentDescription="6200 рублей"
+
+        android:textColor="#F44438"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/cat_food" />
+
+    <TextView
+        android:id="@+id/cat_transport"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="🚕 Транспорт"
+        android:contentDescription="транспорт"
+
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/cat_food" />
+
+    <TextView
+        android:id="@+id/cat_transport_amount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="3 200 ₽"
+        android:contentDescription="3200 рублей"
+
+        android:textColor="#F44438"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/cat_transport" />
+
+    <TextView
+        android:id="@+id/cat_cafe"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="☕ Кафе и рестораны"
+        android:contentDescription="кафе и рестораны"
+
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/cat_transport" />
+
+    <TextView
+        android:id="@+id/cat_cafe_amount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="4 500 ₽"
+        android:contentDescription="4500 рублей"
+
+        android:textColor="#F44438"
+
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/cat_cafe" />
+
+    <TextView
+        android:id="@+id/cat_shopping"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="👕 Одежда"
+        android:contentDescription="одежда"
+
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/cat_cafe" />
+
+    <TextView
+        android:id="@+id/cat_shopping_amount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="3 550 ₽"
+        android:contentDescription="3550 рублей"
+
+        android:textSize="20sp"
+        android:textColor="#F44438"
+
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/cat_shopping" />
+
+    <TextView
+        android:id="@+id/cat_entertainment"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="🎬 Развлечения"
+        android:contentDescription="развлечения"
+
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/cat_shopping" />
+
+    <TextView
+        android:id="@+id/cat_entertainment_amount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="1 000 ₽"
+        android:contentDescription="1000 рублей"
+
+        android:textColor="#F44438"
+
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/cat_entertainment" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

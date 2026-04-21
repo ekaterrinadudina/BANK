@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/title_all"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="НЕДАВНИЕ ОПЕРАЦИИ"
+        android:contentDescription="Недавние операции"
+
+        android:textSize="30sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/op1_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Поход в магазин"
+        android:contentDescription="Поход в магазин"
+
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/title_all" />
+
+    <TextView
+        android:id="@+id/op1_amount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="-1 250 ₽"
+        android:contentDescription="-1 250 рублей"
+
+        android:textColor="#F44336"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/op1_name" />
+
+    <TextView
+        android:id="@+id/op1_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="-40dp"
+        android:text="сегодня, 14:30"
+        android:contentDescription="сегодня, 14:30"
+
+        android:textColor="#999999"
+        android:textSize="12sp"
+        app:layout_constraintStart_toStartOf="@+id/op1_name"
+        app:layout_constraintTop_toBottomOf="@+id/op1_name" />
+
+    <TextView
+        android:id="@+id/op2_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="60dp"
+        android:text="Перевод от Лыковой Д."
+        android:contentDescription="Перевод от Лыковой Д."
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/op1_date" />
+
+    <TextView
+        android:id="@+id/op2_amount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="+5 000 ₽"
+        android:contentDescription="+5 000 рублей"
+
+        android:textColor="#4CAF50"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/op2_name" />
+
+    <TextView
+        android:id="@+id/op2_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="-40dp"
+        android:text="вчера, 10:15"
+        android:contentDescription="вчера в 10 часов 15 минут"
+
+        android:textColor="#999999"
+        android:textSize="12sp"
+        app:layout_constraintStart_toStartOf="@+id/op2_name"
+        app:layout_constraintTop_toBottomOf="@+id/op2_name" />
+
+    <TextView
+        android:id="@+id/op3_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="60dp"
+        android:text="Кофейня"
+        android:contentDescription="кофейня"
+
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/op2_date" />
+
+    <TextView
+        android:id="@+id/op3_amount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="-350 ₽"
+        android:contentDescription="-350 рублей"
+
+        android:textColor="#F44336"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/op3_name" />
+
+    <TextView
+        android:id="@+id/op3_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="-40dp"
+        android:text="вчера, 09:45"
+        android:contentDescription="вчера в 9 часов 45 минут"
+
+        android:textColor="#999999"
+        android:textSize="12sp"
+        app:layout_constraintStart_toStartOf="@+id/op3_name"
+        app:layout_constraintTop_toBottomOf="@+id/op3_name" />
+
+    <TextView
+        android:id="@+id/op4_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="60dp"
+        android:text="Оплата связи"
+        android:contentDescription="оплата связи"
+
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/op3_date" />
+
+    <TextView
+        android:id="@+id/op4_amount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="-500 ₽"
+        android:contentDescription="-500 рублей"
+
+        android:textColor="#F44336"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/op4_name" />
+
+    <TextView
+        android:id="@+id/op4_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="-40dp"
+        android:text="позавчера, 16:20"
+        android:contentDescription="позавчера в 16 часов 20 минут"
+
+        android:textColor="#999999"
+        android:textSize="12sp"
+        app:layout_constraintStart_toStartOf="@+id/op4_name"
+        app:layout_constraintTop_toBottomOf="@+id/op4_name" />
+
+    <TextView
+        android:id="@+id/op5_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:text="Заработная плата"
+        android:contentDescription="заработная плата"
+
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/op4_date" />
+
+    <TextView
+        android:id="@+id/op5_amount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="+35000 ₽"
+        android:contentDescription="+35000 рублей"
+
+        android:textColor="#4DB051"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/op5_name" />
+
+    <TextView
+        android:id="@+id/op6_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="Поход в ресторан"
+        android:contentDescription="поход в ресторан"
+
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/op5_name" />
+
+    <TextView
+        android:id="@+id/op6_amount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="-4500 ₽"
+        android:contentDescription="-4500 рублей"
+
+        android:textColor="#F44336"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/op6_name" />
+
+    <TextView
+        android:id="@+id/op7_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="Сбор бутылок"
+        android:contentDescription="сбор бутылок"
+
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/op6_name" />
+
+    <TextView
+        android:id="@+id/op7_amount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="+10000 ₽"
+        android:contentDescription="+10000 рублей"
+
+        android:textColor="#4DB051"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/op7_name" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
